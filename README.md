@@ -33,3 +33,22 @@ Hệ thống tự động tạo video hoạt hình ngắn (~2–3 phút, tỉ l�
    npm run pipeline:render -- <projectId>
    ```
    Video hoàn chỉnh sẽ nằm tại `projects/<projectId>/output.mp4`.
+
+---
+
+## 3. Chạy Telegram Bot Agent (Điều khiển từ iPad / Điện thoại)
+
+1. Mở Telegram trên iPad, tìm `@BotFather` → gõ `/newbot` để lấy `TELEGRAM_BOT_TOKEN`.
+2. Điền vào `.env`:
+   - `TELEGRAM_BOT_TOKEN=...`
+   - `GEMINI_API_KEY=...`
+   - `ALLOWED_TELEGRAM_IDS=<Telegram user ID của bạn>` *(khuyên dùng để chỉ mình bạn gọi được bot)*
+3. **Chạy trên máy hiện tại:**
+   ```bash
+   npm run bot:start
+   ```
+4. **Hoặc chạy 24/7 trên Cloud VPS bằng Docker:**
+   ```bash
+   docker compose up -d --build
+   ```
+   Sau đó chỉ cần mở Telegram trên iPad, nhắn chủ đề câu chuyện → bấm duyệt **Gate 1** → xem ảnh & bấm duyệt **Gate 2** → nhận thẳng file `.mp4` về iPad!

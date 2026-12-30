@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "studio": "remotion studio src/remotion/index.ts",
+    "bot:start": "tsx src/bot/telegram-agent.ts",
     "build:check": "tsc --noEmit",
     "pipeline:script": "tsx src/cli/run-script.ts",
     "pipeline:visuals": "tsx src/cli/run-visuals.ts",
@@ -24,6 +25,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "remotion": "^4.0.0",
+    "telegraf": "^4.16.3",
     "zod": "4.6.7"
   },
   "devDependencies": {

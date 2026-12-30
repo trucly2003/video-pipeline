@@ -4,6 +4,7 @@ node_modules/
 lemo-opuscar/
 __pycache__/
 .env
+bot_state.json
 dist/
 out/
 projects/*/output.mp4

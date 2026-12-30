@@ -26,6 +26,7 @@ const defaultTimeline: TimelineData = {
       appearance: {
         skinColor: '#D9A077',
         hairColor: '#2B2623',
+        hairStyle: 'short',
         shirtColor: '#5B8DB8',
         pantsColor: '#323B4C',
         hat: 'hardhat',

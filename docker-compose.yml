@@ -1,0 +1,12 @@
+services:
+  video-agent:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./lemo-opuscar/films:/app/lemo-opuscar/films
+      - hf_cache:/root/.cache/huggingface
+
+volumes:
+  hf_cache:

@@ -26,12 +26,13 @@ def validate_lines(raw: object) -> list[dict[str, str]]:
             raise ValueError(f"lines[{idx}] must be an object.")
         line_id = str(item.get("id", "")).strip()
         text = str(item.get("text", "")).strip()
+        voice = str(item.get("voice", "")).strip()
         if not line_id or not text:
             raise ValueError(f"lines[{idx}] requires non-empty 'id' and 'text'.")
         if line_id in seen:
             raise ValueError(f"Duplicate line id: '{line_id}'.")
         seen.add(line_id)
-        validated.append({"id": line_id, "text": text})
+        validated.append({"id": line_id, "text": text, "voice": voice})
     return validated
 
 
@@ -62,12 +63,13 @@ def main() -> None:
     dur_path = out_dir / "dur.json"
     durs: dict[str, float] = {}
     tts: Vieneu | None = None
-    voice_data = None
+    voice_cache: dict[str, object] = {}
 
     for item in lines:
         line_id = item["id"]
         text = item["text"]
-        h = text_hash(text, voice_name)
+        line_voice = item["voice"] or voice_name
+        h = text_hash(text, line_voice)
         out_wav = out_dir / f"{line_id}.wav"
 
         if not force and out_wav.exists() and cache.get(line_id) == h:
@@ -77,10 +79,14 @@ def main() -> None:
 
         if tts is None:
             tts = Vieneu()
-            if voice_name:
-                voice_data = tts.get_preset_voice(voice_name)
 
-        print(f"Synthesizing {line_id} ({voice_name or 'default'}): {text[:50]}...")
+        voice_data = None
+        if line_voice:
+            if line_voice not in voice_cache:
+                voice_cache[line_voice] = tts.get_preset_voice(line_voice)
+            voice_data = voice_cache[line_voice]
+
+        print(f"Synthesizing {line_id} ({line_voice or 'default'}): {text[:50]}...")
         audio = tts.infer(text=text, voice=voice_data) if voice_data is not None else tts.infer(text=text)
         if audio is None or len(audio) == 0:
             raise RuntimeError(f"VieNeu returned empty audio for '{line_id}'.")

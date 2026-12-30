@@ -38,22 +38,49 @@ def slow_and_deepen_wav(ffmpeg_bin: str, src: Path, dst: Path) -> float:
     return get_wav_duration(dst)
 
 
-def synth_horror_music(total_sec: float, vo_spans: list[tuple[float, float]]) -> np.ndarray:
+def synth_music(total_sec: float, vo_spans: list[tuple[float, float]], mood: str = "horror") -> np.ndarray:
     n_samples = int(total_sec * SR)
     t = np.linspace(0, total_sec, n_samples, endpoint=False)
 
-    # 1. Dark atmospheric D-minor pad (D2 + A2 + F3 soft sines)
-    pad = (
-        0.35 * np.sin(2 * np.pi * 73.42 * t)
-        + 0.25 * np.sin(2 * np.pi * 110.00 * t)
-        + 0.15 * np.sin(2 * np.pi * 174.61 * t + 0.3 * np.sin(2 * np.pi * 0.2 * t))
-    )
-    pad *= 0.14
+    mood_cfg = {
+        "horror": {
+            "pad": [73.42, 110.00, 174.61],
+            "melody": [293.66, 349.23, 440.00, 466.16, 440.00, 392.00, 329.63, 293.66],
+            "step": 1.6,
+            "decay": 2.1,
+        },
+        "warm": {
+            "pad": [130.81, 196.00, 261.63],
+            "melody": [261.63, 329.63, 392.00, 493.88, 440.00, 392.00, 329.63, 293.66],
+            "step": 1.1,
+            "decay": 2.6,
+        },
+        "happy": {
+            "pad": [196.00, 246.94, 293.66],
+            "melody": [392.00, 493.88, 587.33, 659.25, 587.33, 493.88, 440.00, 392.00],
+            "step": 0.75,
+            "decay": 3.2,
+        },
+        "inspiring": {
+            "pad": [174.61, 220.00, 261.63],
+            "melody": [349.23, 440.00, 523.25, 659.25, 587.33, 523.25, 440.00, 392.00],
+            "step": 1.0,
+            "decay": 2.4,
+        },
+    }
+    cfg = mood_cfg.get(mood, mood_cfg["horror"])
 
-    # 2. Haunting slow piano/music-box notes in D minor (D4, F4, A4, Bb4, A4, G4, E4, D4)
-    melody = [293.66, 349.23, 440.00, 466.16, 440.00, 392.00, 329.63, 293.66]
+    p0, p1, p2 = cfg["pad"]
+    pad = (
+        0.35 * np.sin(2 * np.pi * p0 * t)
+        + 0.25 * np.sin(2 * np.pi * p1 * t)
+        + 0.15 * np.sin(2 * np.pi * p2 * t + 0.3 * np.sin(2 * np.pi * 0.2 * t))
+    )
+    pad *= 0.12
+
+    melody = cfg["melody"]
     notes_layer = np.zeros(n_samples, dtype=np.float64)
-    step = 1.6  # slow, suspenseful
+    step = cfg["step"]
     idx = 0
     cur = 0.5
     while cur < total_sec - 1.0:
@@ -62,7 +89,7 @@ def synth_horror_music(total_sec: float, vo_spans: list[tuple[float, float]]) ->
         dur_i = int(2.6 * SR)
         end_i = min(n_samples, start_i + dur_i)
         nt = np.arange(end_i - start_i) / SR
-        env = np.exp(-nt * 2.1) * (1.0 - np.exp(-nt * 60.0))
+        env = np.exp(-nt * cfg["decay"]) * (1.0 - np.exp(-nt * 60.0))
         tone = (
             0.7 * np.sin(2 * np.pi * freq * nt)
             + 0.25 * np.sin(2 * np.pi * freq * 2.0 * nt) * np.exp(-nt * 3.5)
@@ -103,6 +130,11 @@ def synth_horror_music(total_sec: float, vo_spans: list[tuple[float, float]]) ->
 def main() -> None:
     film_dir = Path(sys.argv[1])
     ffmpeg_bin = sys.argv[2]
+    mood = "horror"
+    if "--mood" in sys.argv[3:]:
+        mi = sys.argv.index("--mood")
+        if mi + 1 < len(sys.argv):
+            mood = sys.argv[mi + 1]
 
     lines = json.loads((film_dir / "lines.json").read_text(encoding="utf-8"))
     voices_dir = film_dir / "voices"
@@ -133,7 +165,7 @@ def main() -> None:
         cursor += durs[lid] + 0.65
 
     total_sec = round(cursor + 1.5, 2)
-    music = synth_horror_music(total_sec, vo_spans)
+    music = synth_music(total_sec, vo_spans, mood=mood)
 
     # Mix voice tracks + ducked music
     mix = music.copy()
