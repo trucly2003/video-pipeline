@@ -9,8 +9,10 @@ description: Brainstorm a relatable 9:16 Vietnamese animated story, choose a lem
 Create a structured 9:16 Vietnamese story for `lemo-opuscar` + `VieNeu-TTS` with an explicit Gate 1 checkpoint.
 
 ## Steps
-1. Confirm topic, target duration (default ~60–150s), `lemo-opuscar` style (e.g. `hd-2d`, `mid-century-cartoon`), and kebab-case `projectId`.
-2. Create `lemo-opuscar/films/<projectId>/`:
+1. Confirm topic, target duration (default ~120–150s), `lemo-opuscar` style (e.g. `scifi-toon`, `hd-2d`, `midcentury-toon`), and kebab-case `projectId`.
+2. If the topic involves a real place or urban legend (e.g. Thuận Kiều Plaza, Đèo Hải Vân), gather real-world facts, dates, and local anecdotes first (`search_web` or Gemini Google Search grounding).
+3. Structure the story with a **3-second hook** (striking question, real landmark, or eerie detail in line 1), witness dialogue lines (`isDialogue: true` with distinct character voices), and a chilling/memorable twist ending.
+4. Create `lemo-opuscar/films/<projectId>/`:
    - `lines.json`: Array of `{ "id": "n1", "text": "..." }` (unique `id`, non-empty Vietnamese text, short sentences <= 25 words for clean 9:16 subtitle wrapping).
    - `script.md`: Human-readable summary (title, characters, scene-by-scene narration/dialogue).
    - `meta.json`:

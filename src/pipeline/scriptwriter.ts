@@ -18,12 +18,13 @@ export async function generateScript(
   const ai = new GoogleGenAI({ apiKey: config.geminiApiKey });
   const sceneCount = Math.max(8, Math.round(targetDurationSec / 10));
 
-  const prompt = `Bạn là biên kịch video hoạt hình ngắn TikTok (tỉ lệ 9:16) phong cách gần gũi, đời thường, nhân vật con người hoạt hình ấm áp.
+  const prompt = `Bạn là biên kịch & người kể chuyện chuyên viết kịch bản TikTok 9:16 theo phong cách **kể chuyện có thật / truyền thuyết đô thị / bí ẩn địa danh** cực kỳ cuốn hút.
 Hãy viết kịch bản cho chủ đề: "${topic}".
 Thời lượng mục tiêu: khoảng ${targetDurationSec} giây (~${sceneCount} cảnh, mỗi cảnh 7-12 giây).
 
 YÊU CẦU BẮT BUỘC:
-1. Lời thoại (narration) bằng Tiếng Việt tự nhiên, gần gũi, dễ nghe, câu ngắn gọn phù hợp đọc voiceover TikTok.
+1. **Hook 3 giây đầu (cảnh 1):** Mở thẳng bằng câu hỏi rùng mình, mốc thời gian hoặc chi tiết địa danh có thật để giữ chân người xem ngay lập tức.
+2. **Chi tiết chân thực:** Lồng ghép địa danh, năm tháng, lời kể nhân chứng (bảo vệ, tài xế, người dân) tạo cảm giác như câu chuyện có thật; câu văn ngắn gọn tự nhiên.
 2. Mô tả hình ảnh (visualPrompt, artStylePrompt) bằng Tiếng Anh để đưa vào AI tạo ảnh (phong cách: warm relatable 2D cartoon illustration, expressive human characters, cozy lighting, vertical 9:16 composition, clean lines).
 3. Trả về JSON hợp lệ theo đúng cấu trúc sau (không bọc markdown):
 {

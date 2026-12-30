@@ -97,6 +97,21 @@ async function getFfmpegBin(): Promise<string> {
   return mod || 'ffmpeg';
 }
 
+async function researchTopicFacts(topic: string): Promise<string> {
+  try {
+    const res = await ai.models.generateContent({
+      model: 'gemini-3.5-flash-lite',
+      contents: `Hãy tìm và tóm tắt ngắn gọn (4-6 gạch đầu dòng) các thông tin có thật, địa danh, mốc thời gian, hoặc giai thoại/truyền thuyết đô thị nổi tiếng ở Việt Nam liên quan đến: "${topic}". Chỉ nêu các chi tiết hấp dẫn nhất để đưa vào video kể chuyện.`,
+      config: {
+        tools: [{ googleSearch: {} }],
+      },
+    });
+    return res.text?.trim() ?? '';
+  } catch {
+    return '';
+  }
+}
+
 async function generateStoryPlan(
   topic: string,
   narratorVoice: string,
@@ -116,23 +131,31 @@ async function generateStoryPlan(
       .slice(0, 24) || 'story';
   const projectId = `${slug}-${Date.now().toString().slice(-4)}`;
 
+  const realFacts = await researchTopicFacts(topic);
+  const factsBlock = realFacts
+    ? `\nTƯ LIỆU THỰC TẾ & GIAI THOẠI THU THẬP ĐƯỢC (hãy lồng ghép tự nhiên vào lời kể):\n${realFacts}\n`
+    : '';
+
   const styleHint = refStyle
     ? `\nÁp dụng phong cách & bảng màu từ ảnh mẫu của người dùng: ${refStyle.styleSummary}, mood="${refStyle.mood}", palette=${JSON.stringify(refStyle.palette)}.`
     : '';
 
-  const prompt = `Bạn là biên kịch phim hoạt hình 2D ngắn (tỉ lệ 9:16 TikTok, thời lượng > 2 phút, nhiều buổi & nhiều cảnh).
-Hãy viết kịch bản hấp dẫn, kịch tính bằng Tiếng Việt cho chủ đề: "${topic}".${styleHint}
-Yêu cầu:
-- Chọn "mood" phù hợp nhất với nội dung: "horror" | "warm" | "happy" | "inspiring".
-- Chia thành 6-8 cảnh (shots), đi qua nhiều buổi (morning, dusk, night-room, night-street, horror-closeup, dawn).
-- Tổng cộng 15-18 câu thoại ngắn (mỗi câu <= 25 từ).
-- Đa giọng nhân vật: lời dẫn chuyện ("isDialogue": false) dùng "${narratorVoice}"; mỗi nhân vật nói trực tiếp ("isDialogue": true) gán 1 giọng riêng khác nhau từ danh sách: ["Thái Sơn", "Hải Đăng", "Ngọc Linh", "Mỹ Duyên", "Trúc Ly", "Thiện Minh"] cho hợp giới tính & tuổi tác.
-- Trả về JSON thuần theo đúng cấu trúc:
+  const prompt = `Bạn là biên kịch & người kể chuyện chuyên viết kịch bản TikTok 9:16 (> 2 phút) theo phong cách **kể chuyện có thật / truyền thuyết đô thị / bí ẩn địa danh** cực kỳ cuốn hút.
+Chủ đề: "${topic}".${factsBlock}${styleHint}
+
+NGUYÊN TẮC KỂ CHUYỆN THU HÚT:
+1. **Hook 3 giây đầu (câu n1):** Phải đánh thẳng vào sự tò mò bằng địa danh có thật, mốc thời gian, hoặc câu hỏi gây rùng mình/tò mò khiến người xem không lướt qua được.
+2. **Chi tiết chân thực:** Lồng ghép tên đường, địa danh, năm tháng, giai thoại truyền miệng hoặc lời kể của nhân chứng (bác bảo vệ, tài xế xe tải, người dân địa phương...) để tạo cảm giác chân thật như phóng sự/trải nghiệm thật.
+3. **Nhịp điệu cao trào:** Chia 6-8 cảnh qua nhiều buổi (morning, dusk, night-room, night-street, horror-closeup, dawn), giữ câu văn ngắn gọn (<= 25 từ/câu), tổng 15-18 câu, kết thúc bằng một câu đọng lại hoặc cú twist lạnh gáy.
+4. **Đa giọng nhân vật:** Lời dẫn chuyện ("isDialogue": false) dùng "${narratorVoice}"; mỗi nhân chứng/nhân vật nói trực tiếp ("isDialogue": true) gán 1 giọng riêng từ ["Thái Sơn", "Hải Đăng", "Ngọc Linh", "Mỹ Duyên", "Trúc Ly", "Thiện Minh"].
+5. Chọn "mood" phù hợp ("horror" | "warm" | "happy" | "inspiring").
+
+Trả về JSON thuần theo đúng cấu trúc:
 {
   "projectId": "${projectId}",
-  "title": "Tiêu đề ngắn gọn",
+  "title": "Tiêu đề ngắn gọn, giật gân/tò mò",
   "summary": "Tóm tắt cốt truyện 2-3 câu",
-  "mood": "warm",
+  "mood": "horror",
   "palette": { "skyTop": "#1E2638", "skyBot": "#4B5B78", "ground": "#2D323E", "shirtColor": "#4D7EA8", "accentColor": "#D6BE82" },
   "shots": [
     {
@@ -142,7 +165,7 @@ Yêu cầu:
       "walking": true | false,
       "emotion": "neutral" | "worried" | "scared" | "stern" | "shocked",
       "lines": [
-        { "id": "n1", "text": "Lời thoại tiếng Việt...", "isDialogue": false, "speaker": "", "voice": "${narratorVoice}" }
+        { "id": "n1", "text": "Câu hook mở đầu...", "isDialogue": false, "speaker": "", "voice": "${narratorVoice}" }
       ]
     }
   ]
