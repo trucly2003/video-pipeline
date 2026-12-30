@@ -1,0 +1,187 @@
+{
+  "projectId": "chuyen-xe-cuoi-ngay",
+  "title": "Chuyến xe cuối ngày",
+  "ideaSummary": "Câu chuyện về chú Hùng — một tài xế xe ôm công nghệ ngoài 40 tuổi luôn chạy cuốc muộn để lo cho con gái học đại học. Chú từng tủi thân vì nghĩ con gái ngại nghề nghiệp của mình, cho đến một buổi tối mưa tầm tã trước cổng trường.",
+  "mood": "warm",
+  "artStylePrompt": "Warm relatable 2D flat vector puppet cartoon with crisp dark outlines, muted earthy tones, atmospheric evening lighting, vertical 9:16 framing",
+  "characters": [
+    {
+      "id": "char-hung",
+      "name": "Chú Hùng",
+      "description": "45 tuổi, tài xế xe ôm công nghệ, da ngăm, râu lún phún, mặc áo khoác xanh, đội mũ bảo hiểm",
+      "visualPrompt": "45-year-old Vietnamese motorbike driver, tanned skin, slight stubble, green-blue jacket, helmet, warm tired eyes",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      }
+    },
+    {
+      "id": "char-linh",
+      "name": "Bé Linh",
+      "description": "19 tuổi, sinh viên năm nhất, hiền lành, mặc áo sơ mi trắng/áo khoác nhẹ, đeo ba lô",
+      "visualPrompt": "19-year-old Vietnamese female college student, gentle expression, light cardigan, backpack",
+      "appearance": {
+        "skinColor": "#EAC0A2",
+        "hairColor": "#1F1B18",
+        "hairStyle": "long",
+        "shirtColor": "#E2877B",
+        "pantsColor": "#3A4458",
+        "hat": "none",
+        "hatColor": "#E6C235",
+        "stubble": false
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "title": "Mở đầu — Chín giờ tối",
+      "narration": "Chín giờ tối, khi phố đã lên đèn và người ta bắt đầu về nhà ăn cơm, tôi vẫn đứng chờ cuốc xe cuối cùng.",
+      "visualPrompt": "Driver waiting by roadside at dusk under streetlamp",
+      "characterName": "Chú Hùng",
+      "emotion": "thinking",
+      "cameraMotion": "zoom-in",
+      "setting": "city-dusk",
+      "sfx": { "type": "chime", "atMs": 200 },
+      "estimatedDurationSec": 11
+    },
+    {
+      "id": "scene-02",
+      "title": "Nghề chạy xe 6 năm",
+      "narration": "Tôi chạy xe ôm công nghệ cũng đã được sáu năm. Nắng thì rát mặt, mưa thì ướt sũng cả hai ống quần.",
+      "visualPrompt": "Driver looking tired in warm evening light",
+      "characterName": "Chú Hùng",
+      "emotion": "neutral",
+      "cameraMotion": "pan-right",
+      "setting": "city-dusk",
+      "sfx": { "type": "none" },
+      "estimatedDurationSec": 11
+    },
+    {
+      "id": "scene-03",
+      "title": "Lý do cố gắng",
+      "narration": "Nhưng mỗi lần điện thoại báo tiền học phí của con gái sắp tới hạn, tôi lại tự nhủ: cố thêm vài cuốc nữa thôi.",
+      "visualPrompt": "Driver smiling softly thinking of his daughter",
+      "characterName": "Chú Hùng",
+      "emotion": "happy",
+      "cameraMotion": "zoom-out",
+      "setting": "city-dusk",
+      "sfx": { "type": "ding", "atMs": 300 },
+      "estimatedDurationSec": 11
+    },
+    {
+      "id": "scene-04",
+      "title": "Nỗi chạnh lòng",
+      "narration": "Chỉ có một điều làm tôi chạnh lòng. Từ ngày con bé lên đại học, nó ít khi chịu để tôi chở tới tận cổng trường.",
+      "visualPrompt": "Driver looking slightly sad in the night",
+      "characterName": "Chú Hùng",
+      "emotion": "sad",
+      "cameraMotion": "zoom-in",
+      "setting": "night",
+      "sfx": { "type": "whoosh", "atMs": 100 },
+      "estimatedDurationSec": 11
+    },
+    {
+      "id": "scene-05",
+      "title": "Lời dặn của con",
+      "narration": "Lần nào gần tới nơi, nó cũng vội vã vỗ vai tôi: Ba dừng đầu hẻm được rồi, con đi bộ vào cho tiện.",
+      "visualPrompt": "Daughter gesturing politely to stop early",
+      "characterName": "Bé Linh",
+      "emotion": "neutral",
+      "cameraMotion": "pan-left",
+      "setting": "city-day",
+      "sfx": { "type": "pop", "atMs": 200 },
+      "estimatedDurationSec": 10
+    },
+    {
+      "id": "scene-06",
+      "title": "Suy nghĩ của người cha",
+      "narration": "Tôi không hỏi, nhưng trong bụng cứ nghĩ mãi... hay là nó ngại vì áo ba bạc màu, ngại vì bạn bè thấy ba làm nghề này.",
+      "visualPrompt": "Driver looking down thoughtfully at night",
+      "characterName": "Chú Hùng",
+      "emotion": "sad",
+      "cameraMotion": "zoom-in",
+      "setting": "night",
+      "sfx": { "type": "none" },
+      "estimatedDurationSec": 12
+    },
+    {
+      "id": "scene-07",
+      "title": "Đêm mưa tầm tã",
+      "narration": "Cho đến tối thứ sáu tuần trước. Trời đổ mưa như trút, tôi nhận được một cuốc đặt xe ngay gần cổng trường của con.",
+      "visualPrompt": "Driver at night under dark rain sky",
+      "characterName": "Chú Hùng",
+      "emotion": "surprised",
+      "cameraMotion": "zoom-out",
+      "setting": "night",
+      "sfx": { "type": "whoosh", "atMs": 150 },
+      "estimatedDurationSec": 11
+    },
+    {
+      "id": "scene-08",
+      "title": "Bắt gặp con gái",
+      "narration": "Vừa tấp xe vào mái hiên, tôi sững người thấy con bé đang đứng co ro cùng nhóm bạn, tay ôm chặt một hộp cơm giữ nhiệt.",
+      "visualPrompt": "Daughter standing warmly under shelter",
+      "characterName": "Bé Linh",
+      "emotion": "thinking",
+      "cameraMotion": "zoom-in",
+      "setting": "night",
+      "sfx": { "type": "chime", "atMs": 200 },
+      "estimatedDurationSec": 11
+    },
+    {
+      "id": "scene-09",
+      "title": "Câu nói bất ngờ",
+      "narration": "Một đứa bạn hỏi sao nó không bắt xe về. Nó cười nhẹ: Không, tớ chờ ba tớ. Ba tớ chạy xe ngoài kia cực lắm, tớ mang cơm tối cho ba.",
+      "visualPrompt": "Daughter smiling warmly and proudly",
+      "characterName": "Bé Linh",
+      "emotion": "happy",
+      "cameraMotion": "zoom-out",
+      "setting": "night",
+      "sfx": { "type": "ding", "atMs": 300 },
+      "estimatedDurationSec": 13
+    },
+    {
+      "id": "scene-10",
+      "title": "Sự thật vỡ òa",
+      "narration": "Lúc đó tôi mới biết, lý do nó hay xuống đầu hẻm... là vì sợ tôi chạy xe quay đầu giữa giờ cao điểm sẽ nguy hiểm.",
+      "visualPrompt": "Driver looking touched and emotional",
+      "characterName": "Chú Hùng",
+      "emotion": "surprised",
+      "cameraMotion": "zoom-in",
+      "setting": "indoor-warm",
+      "sfx": { "type": "none" },
+      "estimatedDurationSec": 12
+    },
+    {
+      "id": "scene-11",
+      "title": "Hộp cơm ấm",
+      "narration": "Tối hôm đó, hai cha con ngồi ăn vội dưới mái hiên. Hộp cơm nguội mất một nửa, nhưng sao lòng tôi lại ấm đến lạ.",
+      "visualPrompt": "Driver smiling with deep warmth indoors",
+      "characterName": "Chú Hùng",
+      "emotion": "happy",
+      "cameraMotion": "pan-right",
+      "setting": "indoor-warm",
+      "sfx": { "type": "chime", "atMs": 250 },
+      "estimatedDurationSec": 12
+    },
+    {
+      "id": "scene-12",
+      "title": "Kết thúc",
+      "narration": "Hóa ra, con cái chưa bao giờ xấu hổ vì đôi tay chai sạn của cha mẹ. Chỉ là chúng ta tự ti quá mà quên mất mình được thương nhiều thế nào.",
+      "visualPrompt": "Warm closing scene at dusk",
+      "characterName": "Chú Hùng",
+      "emotion": "happy",
+      "cameraMotion": "zoom-out",
+      "setting": "city-dusk",
+      "sfx": { "type": "chime", "atMs": 200 },
+      "estimatedDurationSec": 13
+    }
+  ],
+  "approved": true
+}

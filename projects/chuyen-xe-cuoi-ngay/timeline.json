@@ -1,0 +1,1898 @@
+{
+  "projectId": "chuyen-xe-cuoi-ngay",
+  "title": "Chuyến xe cuối ngày",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationMs": 64200,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "title": "Mở đầu — Chín giờ tối",
+      "narration": "Chín giờ tối, khi phố đã lên đèn và người ta bắt đầu về nhà ăn cơm, tôi vẫn đứng chờ cuốc xe cuối cùng.",
+      "imagePath": "scenes/scene-01.vector.png",
+      "audioPath": "audio/scene-01.mp3",
+      "startMs": 0,
+      "durationMs": 5350,
+      "emotion": "thinking",
+      "cameraMotion": "zoom-in",
+      "setting": "city-dusk",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Chín",
+          "startMs": 0,
+          "endMs": 443
+        },
+        {
+          "word": "giờ",
+          "startMs": 443,
+          "endMs": 775
+        },
+        {
+          "word": "tối,",
+          "startMs": 775,
+          "endMs": 1218
+        },
+        {
+          "word": "khi",
+          "startMs": 1218,
+          "endMs": 1550
+        },
+        {
+          "word": "phố",
+          "startMs": 1550,
+          "endMs": 1882
+        },
+        {
+          "word": "đã",
+          "startMs": 1882,
+          "endMs": 2104
+        },
+        {
+          "word": "lên",
+          "startMs": 2104,
+          "endMs": 2436
+        },
+        {
+          "word": "đèn",
+          "startMs": 2436,
+          "endMs": 2768
+        },
+        {
+          "word": "và",
+          "startMs": 2768,
+          "endMs": 2990
+        },
+        {
+          "word": "người",
+          "startMs": 2990,
+          "endMs": 3544
+        },
+        {
+          "word": "ta",
+          "startMs": 3544,
+          "endMs": 3766
+        },
+        {
+          "word": "bắt",
+          "startMs": 3766,
+          "endMs": 4098
+        },
+        {
+          "word": "đầu",
+          "startMs": 4098,
+          "endMs": 4430
+        },
+        {
+          "word": "về",
+          "startMs": 4430,
+          "endMs": 4652
+        },
+        {
+          "word": "nhà",
+          "startMs": 4652,
+          "endMs": 4984
+        },
+        {
+          "word": "ăn",
+          "startMs": 4984,
+          "endMs": 5206
+        },
+        {
+          "word": "cơm,",
+          "startMs": 5206,
+          "endMs": 5649
+        },
+        {
+          "word": "tôi",
+          "startMs": 5649,
+          "endMs": 5981
+        },
+        {
+          "word": "vẫn",
+          "startMs": 5981,
+          "endMs": 6313
+        },
+        {
+          "word": "đứng",
+          "startMs": 6313,
+          "endMs": 6756
+        },
+        {
+          "word": "chờ",
+          "startMs": 6756,
+          "endMs": 7088
+        },
+        {
+          "word": "cuốc",
+          "startMs": 7088,
+          "endMs": 7531
+        },
+        {
+          "word": "xe",
+          "startMs": 7531,
+          "endMs": 7753
+        },
+        {
+          "word": "cuối",
+          "startMs": 7753,
+          "endMs": 8196
+        },
+        {
+          "word": "cùng.",
+          "startMs": 8196,
+          "endMs": 8750
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "title": "Nghề chạy xe 6 năm",
+      "narration": "Tôi chạy xe ôm công nghệ cũng đã được sáu năm. Nắng thì rát mặt, mưa thì ướt sũng cả hai ống quần.",
+      "imagePath": "scenes/scene-02.vector.png",
+      "audioPath": "audio/scene-02.mp3",
+      "startMs": 5350,
+      "durationMs": 5350,
+      "emotion": "neutral",
+      "cameraMotion": "pan-right",
+      "setting": "city-dusk",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Tôi",
+          "startMs": 0,
+          "endMs": 329
+        },
+        {
+          "word": "chạy",
+          "startMs": 329,
+          "endMs": 767
+        },
+        {
+          "word": "xe",
+          "startMs": 767,
+          "endMs": 986
+        },
+        {
+          "word": "ôm",
+          "startMs": 986,
+          "endMs": 1205
+        },
+        {
+          "word": "công",
+          "startMs": 1205,
+          "endMs": 1643
+        },
+        {
+          "word": "nghệ",
+          "startMs": 1643,
+          "endMs": 2081
+        },
+        {
+          "word": "cũng",
+          "startMs": 2081,
+          "endMs": 2519
+        },
+        {
+          "word": "đã",
+          "startMs": 2519,
+          "endMs": 2738
+        },
+        {
+          "word": "được",
+          "startMs": 2738,
+          "endMs": 3176
+        },
+        {
+          "word": "sáu",
+          "startMs": 3176,
+          "endMs": 3505
+        },
+        {
+          "word": "năm.",
+          "startMs": 3505,
+          "endMs": 3943
+        },
+        {
+          "word": "Nắng",
+          "startMs": 3943,
+          "endMs": 4381
+        },
+        {
+          "word": "thì",
+          "startMs": 4381,
+          "endMs": 4710
+        },
+        {
+          "word": "rát",
+          "startMs": 4710,
+          "endMs": 5039
+        },
+        {
+          "word": "mặt,",
+          "startMs": 5039,
+          "endMs": 5477
+        },
+        {
+          "word": "mưa",
+          "startMs": 5477,
+          "endMs": 5806
+        },
+        {
+          "word": "thì",
+          "startMs": 5806,
+          "endMs": 6135
+        },
+        {
+          "word": "ướt",
+          "startMs": 6135,
+          "endMs": 6464
+        },
+        {
+          "word": "sũng",
+          "startMs": 6464,
+          "endMs": 6902
+        },
+        {
+          "word": "cả",
+          "startMs": 6902,
+          "endMs": 7121
+        },
+        {
+          "word": "hai",
+          "startMs": 7121,
+          "endMs": 7450
+        },
+        {
+          "word": "ống",
+          "startMs": 7450,
+          "endMs": 7779
+        },
+        {
+          "word": "quần.",
+          "startMs": 7779,
+          "endMs": 8327
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "title": "Lý do cố gắng",
+      "narration": "Nhưng mỗi lần điện thoại báo tiền học phí của con gái sắp tới hạn, tôi lại tự nhủ: cố thêm vài cuốc nữa thôi.",
+      "imagePath": "scenes/scene-03.vector.png",
+      "audioPath": "audio/scene-03.mp3",
+      "startMs": 10700,
+      "durationMs": 5350,
+      "emotion": "happy",
+      "cameraMotion": "zoom-out",
+      "setting": "city-dusk",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Nhưng",
+          "startMs": 0,
+          "endMs": 545
+        },
+        {
+          "word": "mỗi",
+          "startMs": 545,
+          "endMs": 872
+        },
+        {
+          "word": "lần",
+          "startMs": 872,
+          "endMs": 1199
+        },
+        {
+          "word": "điện",
+          "startMs": 1199,
+          "endMs": 1635
+        },
+        {
+          "word": "thoại",
+          "startMs": 1635,
+          "endMs": 2180
+        },
+        {
+          "word": "báo",
+          "startMs": 2180,
+          "endMs": 2507
+        },
+        {
+          "word": "tiền",
+          "startMs": 2507,
+          "endMs": 2943
+        },
+        {
+          "word": "học",
+          "startMs": 2943,
+          "endMs": 3270
+        },
+        {
+          "word": "phí",
+          "startMs": 3270,
+          "endMs": 3597
+        },
+        {
+          "word": "của",
+          "startMs": 3597,
+          "endMs": 3924
+        },
+        {
+          "word": "con",
+          "startMs": 3924,
+          "endMs": 4251
+        },
+        {
+          "word": "gái",
+          "startMs": 4251,
+          "endMs": 4578
+        },
+        {
+          "word": "sắp",
+          "startMs": 4578,
+          "endMs": 4905
+        },
+        {
+          "word": "tới",
+          "startMs": 4905,
+          "endMs": 5232
+        },
+        {
+          "word": "hạn,",
+          "startMs": 5232,
+          "endMs": 5668
+        },
+        {
+          "word": "tôi",
+          "startMs": 5668,
+          "endMs": 5995
+        },
+        {
+          "word": "lại",
+          "startMs": 5995,
+          "endMs": 6322
+        },
+        {
+          "word": "tự",
+          "startMs": 6322,
+          "endMs": 6540
+        },
+        {
+          "word": "nhủ:",
+          "startMs": 6540,
+          "endMs": 6976
+        },
+        {
+          "word": "cố",
+          "startMs": 6976,
+          "endMs": 7194
+        },
+        {
+          "word": "thêm",
+          "startMs": 7194,
+          "endMs": 7630
+        },
+        {
+          "word": "vài",
+          "startMs": 7630,
+          "endMs": 7957
+        },
+        {
+          "word": "cuốc",
+          "startMs": 7957,
+          "endMs": 8393
+        },
+        {
+          "word": "nữa",
+          "startMs": 8393,
+          "endMs": 8720
+        },
+        {
+          "word": "thôi.",
+          "startMs": 8720,
+          "endMs": 9265
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "title": "Nỗi chạnh lòng",
+      "narration": "Chỉ có một điều làm tôi chạnh lòng. Từ ngày con bé lên đại học, nó ít khi chịu để tôi chở tới tận cổng trường.",
+      "imagePath": "scenes/scene-04.vector.png",
+      "audioPath": "audio/scene-04.mp3",
+      "startMs": 16050,
+      "durationMs": 5350,
+      "emotion": "sad",
+      "cameraMotion": "zoom-in",
+      "setting": "night",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Chỉ",
+          "startMs": 0,
+          "endMs": 330
+        },
+        {
+          "word": "có",
+          "startMs": 330,
+          "endMs": 550
+        },
+        {
+          "word": "một",
+          "startMs": 550,
+          "endMs": 880
+        },
+        {
+          "word": "điều",
+          "startMs": 880,
+          "endMs": 1320
+        },
+        {
+          "word": "làm",
+          "startMs": 1320,
+          "endMs": 1650
+        },
+        {
+          "word": "tôi",
+          "startMs": 1650,
+          "endMs": 1980
+        },
+        {
+          "word": "chạnh",
+          "startMs": 1980,
+          "endMs": 2530
+        },
+        {
+          "word": "lòng.",
+          "startMs": 2530,
+          "endMs": 3080
+        },
+        {
+          "word": "Từ",
+          "startMs": 3080,
+          "endMs": 3300
+        },
+        {
+          "word": "ngày",
+          "startMs": 3300,
+          "endMs": 3740
+        },
+        {
+          "word": "con",
+          "startMs": 3740,
+          "endMs": 4070
+        },
+        {
+          "word": "bé",
+          "startMs": 4070,
+          "endMs": 4290
+        },
+        {
+          "word": "lên",
+          "startMs": 4290,
+          "endMs": 4620
+        },
+        {
+          "word": "đại",
+          "startMs": 4620,
+          "endMs": 4950
+        },
+        {
+          "word": "học,",
+          "startMs": 4950,
+          "endMs": 5390
+        },
+        {
+          "word": "nó",
+          "startMs": 5390,
+          "endMs": 5610
+        },
+        {
+          "word": "ít",
+          "startMs": 5610,
+          "endMs": 5830
+        },
+        {
+          "word": "khi",
+          "startMs": 5830,
+          "endMs": 6160
+        },
+        {
+          "word": "chịu",
+          "startMs": 6160,
+          "endMs": 6600
+        },
+        {
+          "word": "để",
+          "startMs": 6600,
+          "endMs": 6820
+        },
+        {
+          "word": "tôi",
+          "startMs": 6820,
+          "endMs": 7150
+        },
+        {
+          "word": "chở",
+          "startMs": 7150,
+          "endMs": 7480
+        },
+        {
+          "word": "tới",
+          "startMs": 7480,
+          "endMs": 7810
+        },
+        {
+          "word": "tận",
+          "startMs": 7810,
+          "endMs": 8140
+        },
+        {
+          "word": "cổng",
+          "startMs": 8140,
+          "endMs": 8580
+        },
+        {
+          "word": "trường.",
+          "startMs": 8580,
+          "endMs": 9350
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "title": "Lời dặn của con",
+      "narration": "Lần nào gần tới nơi, nó cũng vội vã vỗ vai tôi: Ba dừng đầu hẻm được rồi, con đi bộ vào cho tiện.",
+      "imagePath": "scenes/scene-05.vector.png",
+      "audioPath": "audio/scene-05.mp3",
+      "startMs": 21400,
+      "durationMs": 5350,
+      "emotion": "neutral",
+      "cameraMotion": "pan-left",
+      "setting": "city-day",
+      "appearance": {
+        "skinColor": "#EAC0A2",
+        "hairColor": "#1F1B18",
+        "hairStyle": "long",
+        "shirtColor": "#E2877B",
+        "pantsColor": "#3A4458",
+        "hat": "none",
+        "hatColor": "#E6C235",
+        "stubble": false
+      },
+      "words": [
+        {
+          "word": "Lần",
+          "startMs": 0,
+          "endMs": 334
+        },
+        {
+          "word": "nào",
+          "startMs": 334,
+          "endMs": 668
+        },
+        {
+          "word": "gần",
+          "startMs": 668,
+          "endMs": 1002
+        },
+        {
+          "word": "tới",
+          "startMs": 1002,
+          "endMs": 1336
+        },
+        {
+          "word": "nơi,",
+          "startMs": 1336,
+          "endMs": 1782
+        },
+        {
+          "word": "nó",
+          "startMs": 1782,
+          "endMs": 2005
+        },
+        {
+          "word": "cũng",
+          "startMs": 2005,
+          "endMs": 2451
+        },
+        {
+          "word": "vội",
+          "startMs": 2451,
+          "endMs": 2785
+        },
+        {
+          "word": "vã",
+          "startMs": 2785,
+          "endMs": 3008
+        },
+        {
+          "word": "vỗ",
+          "startMs": 3008,
+          "endMs": 3231
+        },
+        {
+          "word": "vai",
+          "startMs": 3231,
+          "endMs": 3565
+        },
+        {
+          "word": "tôi:",
+          "startMs": 3565,
+          "endMs": 4011
+        },
+        {
+          "word": "Ba",
+          "startMs": 4011,
+          "endMs": 4234
+        },
+        {
+          "word": "dừng",
+          "startMs": 4234,
+          "endMs": 4680
+        },
+        {
+          "word": "đầu",
+          "startMs": 4680,
+          "endMs": 5014
+        },
+        {
+          "word": "hẻm",
+          "startMs": 5014,
+          "endMs": 5348
+        },
+        {
+          "word": "được",
+          "startMs": 5348,
+          "endMs": 5794
+        },
+        {
+          "word": "rồi,",
+          "startMs": 5794,
+          "endMs": 6240
+        },
+        {
+          "word": "con",
+          "startMs": 6240,
+          "endMs": 6574
+        },
+        {
+          "word": "đi",
+          "startMs": 6574,
+          "endMs": 6797
+        },
+        {
+          "word": "bộ",
+          "startMs": 6797,
+          "endMs": 7020
+        },
+        {
+          "word": "vào",
+          "startMs": 7020,
+          "endMs": 7354
+        },
+        {
+          "word": "cho",
+          "startMs": 7354,
+          "endMs": 7688
+        },
+        {
+          "word": "tiện.",
+          "startMs": 7688,
+          "endMs": 8245
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "title": "Suy nghĩ của người cha",
+      "narration": "Tôi không hỏi, nhưng trong bụng cứ nghĩ mãi... hay là nó ngại vì áo ba bạc màu, ngại vì bạn bè thấy ba làm nghề này.",
+      "imagePath": "scenes/scene-06.vector.png",
+      "audioPath": "audio/scene-06.mp3",
+      "startMs": 26750,
+      "durationMs": 5350,
+      "emotion": "sad",
+      "cameraMotion": "zoom-in",
+      "setting": "night",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Tôi",
+          "startMs": 0,
+          "endMs": 329
+        },
+        {
+          "word": "không",
+          "startMs": 329,
+          "endMs": 877
+        },
+        {
+          "word": "hỏi,",
+          "startMs": 877,
+          "endMs": 1315
+        },
+        {
+          "word": "nhưng",
+          "startMs": 1315,
+          "endMs": 1863
+        },
+        {
+          "word": "trong",
+          "startMs": 1863,
+          "endMs": 2411
+        },
+        {
+          "word": "bụng",
+          "startMs": 2411,
+          "endMs": 2849
+        },
+        {
+          "word": "cứ",
+          "startMs": 2849,
+          "endMs": 3068
+        },
+        {
+          "word": "nghĩ",
+          "startMs": 3068,
+          "endMs": 3506
+        },
+        {
+          "word": "mãi...",
+          "startMs": 3506,
+          "endMs": 4163
+        },
+        {
+          "word": "hay",
+          "startMs": 4163,
+          "endMs": 4492
+        },
+        {
+          "word": "là",
+          "startMs": 4492,
+          "endMs": 4711
+        },
+        {
+          "word": "nó",
+          "startMs": 4711,
+          "endMs": 4930
+        },
+        {
+          "word": "ngại",
+          "startMs": 4930,
+          "endMs": 5368
+        },
+        {
+          "word": "vì",
+          "startMs": 5368,
+          "endMs": 5587
+        },
+        {
+          "word": "áo",
+          "startMs": 5587,
+          "endMs": 5806
+        },
+        {
+          "word": "ba",
+          "startMs": 5806,
+          "endMs": 6025
+        },
+        {
+          "word": "bạc",
+          "startMs": 6025,
+          "endMs": 6354
+        },
+        {
+          "word": "màu,",
+          "startMs": 6354,
+          "endMs": 6792
+        },
+        {
+          "word": "ngại",
+          "startMs": 6792,
+          "endMs": 7230
+        },
+        {
+          "word": "vì",
+          "startMs": 7230,
+          "endMs": 7449
+        },
+        {
+          "word": "bạn",
+          "startMs": 7449,
+          "endMs": 7778
+        },
+        {
+          "word": "bè",
+          "startMs": 7778,
+          "endMs": 7997
+        },
+        {
+          "word": "thấy",
+          "startMs": 7997,
+          "endMs": 8435
+        },
+        {
+          "word": "ba",
+          "startMs": 8435,
+          "endMs": 8654
+        },
+        {
+          "word": "làm",
+          "startMs": 8654,
+          "endMs": 8983
+        },
+        {
+          "word": "nghề",
+          "startMs": 8983,
+          "endMs": 9421
+        },
+        {
+          "word": "này.",
+          "startMs": 9421,
+          "endMs": 9859
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "title": "Đêm mưa tầm tã",
+      "narration": "Cho đến tối thứ sáu tuần trước. Trời đổ mưa như trút, tôi nhận được một cuốc đặt xe ngay gần cổng trường của con.",
+      "imagePath": "scenes/scene-07.vector.png",
+      "audioPath": "audio/scene-07.mp3",
+      "startMs": 32100,
+      "durationMs": 5350,
+      "emotion": "surprised",
+      "cameraMotion": "zoom-out",
+      "setting": "night",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Cho",
+          "startMs": 0,
+          "endMs": 324
+        },
+        {
+          "word": "đến",
+          "startMs": 324,
+          "endMs": 648
+        },
+        {
+          "word": "tối",
+          "startMs": 648,
+          "endMs": 972
+        },
+        {
+          "word": "thứ",
+          "startMs": 972,
+          "endMs": 1296
+        },
+        {
+          "word": "sáu",
+          "startMs": 1296,
+          "endMs": 1620
+        },
+        {
+          "word": "tuần",
+          "startMs": 1620,
+          "endMs": 2052
+        },
+        {
+          "word": "trước.",
+          "startMs": 2052,
+          "endMs": 2700
+        },
+        {
+          "word": "Trời",
+          "startMs": 2700,
+          "endMs": 3132
+        },
+        {
+          "word": "đổ",
+          "startMs": 3132,
+          "endMs": 3348
+        },
+        {
+          "word": "mưa",
+          "startMs": 3348,
+          "endMs": 3672
+        },
+        {
+          "word": "như",
+          "startMs": 3672,
+          "endMs": 3996
+        },
+        {
+          "word": "trút,",
+          "startMs": 3996,
+          "endMs": 4536
+        },
+        {
+          "word": "tôi",
+          "startMs": 4536,
+          "endMs": 4860
+        },
+        {
+          "word": "nhận",
+          "startMs": 4860,
+          "endMs": 5292
+        },
+        {
+          "word": "được",
+          "startMs": 5292,
+          "endMs": 5724
+        },
+        {
+          "word": "một",
+          "startMs": 5724,
+          "endMs": 6048
+        },
+        {
+          "word": "cuốc",
+          "startMs": 6048,
+          "endMs": 6480
+        },
+        {
+          "word": "đặt",
+          "startMs": 6480,
+          "endMs": 6804
+        },
+        {
+          "word": "xe",
+          "startMs": 6804,
+          "endMs": 7020
+        },
+        {
+          "word": "ngay",
+          "startMs": 7020,
+          "endMs": 7452
+        },
+        {
+          "word": "gần",
+          "startMs": 7452,
+          "endMs": 7776
+        },
+        {
+          "word": "cổng",
+          "startMs": 7776,
+          "endMs": 8208
+        },
+        {
+          "word": "trường",
+          "startMs": 8208,
+          "endMs": 8856
+        },
+        {
+          "word": "của",
+          "startMs": 8856,
+          "endMs": 9180
+        },
+        {
+          "word": "con.",
+          "startMs": 9180,
+          "endMs": 9612
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "title": "Bắt gặp con gái",
+      "narration": "Vừa tấp xe vào mái hiên, tôi sững người thấy con bé đang đứng co ro cùng nhóm bạn, tay ôm chặt một hộp cơm giữ nhiệt.",
+      "imagePath": "scenes/scene-08.vector.png",
+      "audioPath": "audio/scene-08.mp3",
+      "startMs": 37450,
+      "durationMs": 5350,
+      "emotion": "thinking",
+      "cameraMotion": "zoom-in",
+      "setting": "night",
+      "appearance": {
+        "skinColor": "#EAC0A2",
+        "hairColor": "#1F1B18",
+        "hairStyle": "long",
+        "shirtColor": "#E2877B",
+        "pantsColor": "#3A4458",
+        "hat": "none",
+        "hatColor": "#E6C235",
+        "stubble": false
+      },
+      "words": [
+        {
+          "word": "Vừa",
+          "startMs": 0,
+          "endMs": 328
+        },
+        {
+          "word": "tấp",
+          "startMs": 328,
+          "endMs": 656
+        },
+        {
+          "word": "xe",
+          "startMs": 656,
+          "endMs": 875
+        },
+        {
+          "word": "vào",
+          "startMs": 875,
+          "endMs": 1203
+        },
+        {
+          "word": "mái",
+          "startMs": 1203,
+          "endMs": 1531
+        },
+        {
+          "word": "hiên,",
+          "startMs": 1531,
+          "endMs": 2077
+        },
+        {
+          "word": "tôi",
+          "startMs": 2077,
+          "endMs": 2405
+        },
+        {
+          "word": "sững",
+          "startMs": 2405,
+          "endMs": 2842
+        },
+        {
+          "word": "người",
+          "startMs": 2842,
+          "endMs": 3388
+        },
+        {
+          "word": "thấy",
+          "startMs": 3388,
+          "endMs": 3825
+        },
+        {
+          "word": "con",
+          "startMs": 3825,
+          "endMs": 4153
+        },
+        {
+          "word": "bé",
+          "startMs": 4153,
+          "endMs": 4372
+        },
+        {
+          "word": "đang",
+          "startMs": 4372,
+          "endMs": 4809
+        },
+        {
+          "word": "đứng",
+          "startMs": 4809,
+          "endMs": 5246
+        },
+        {
+          "word": "co",
+          "startMs": 5246,
+          "endMs": 5465
+        },
+        {
+          "word": "ro",
+          "startMs": 5465,
+          "endMs": 5684
+        },
+        {
+          "word": "cùng",
+          "startMs": 5684,
+          "endMs": 6121
+        },
+        {
+          "word": "nhóm",
+          "startMs": 6121,
+          "endMs": 6558
+        },
+        {
+          "word": "bạn,",
+          "startMs": 6558,
+          "endMs": 6995
+        },
+        {
+          "word": "tay",
+          "startMs": 6995,
+          "endMs": 7323
+        },
+        {
+          "word": "ôm",
+          "startMs": 7323,
+          "endMs": 7542
+        },
+        {
+          "word": "chặt",
+          "startMs": 7542,
+          "endMs": 7979
+        },
+        {
+          "word": "một",
+          "startMs": 7979,
+          "endMs": 8307
+        },
+        {
+          "word": "hộp",
+          "startMs": 8307,
+          "endMs": 8635
+        },
+        {
+          "word": "cơm",
+          "startMs": 8635,
+          "endMs": 8963
+        },
+        {
+          "word": "giữ",
+          "startMs": 8963,
+          "endMs": 9291
+        },
+        {
+          "word": "nhiệt.",
+          "startMs": 9291,
+          "endMs": 9947
+        }
+      ]
+    },
+    {
+      "id": "scene-09",
+      "title": "Câu nói bất ngờ",
+      "narration": "Một đứa bạn hỏi sao nó không bắt xe về. Nó cười nhẹ: Không, tớ chờ ba tớ. Ba tớ chạy xe ngoài kia cực lắm, tớ mang cơm tối cho ba.",
+      "imagePath": "scenes/scene-09.vector.png",
+      "audioPath": "audio/scene-09.mp3",
+      "startMs": 42800,
+      "durationMs": 5350,
+      "emotion": "happy",
+      "cameraMotion": "zoom-out",
+      "setting": "night",
+      "appearance": {
+        "skinColor": "#EAC0A2",
+        "hairColor": "#1F1B18",
+        "hairStyle": "long",
+        "shirtColor": "#E2877B",
+        "pantsColor": "#3A4458",
+        "hat": "none",
+        "hatColor": "#E6C235",
+        "stubble": false
+      },
+      "words": [
+        {
+          "word": "Một",
+          "startMs": 0,
+          "endMs": 335
+        },
+        {
+          "word": "đứa",
+          "startMs": 335,
+          "endMs": 670
+        },
+        {
+          "word": "bạn",
+          "startMs": 670,
+          "endMs": 1005
+        },
+        {
+          "word": "hỏi",
+          "startMs": 1005,
+          "endMs": 1340
+        },
+        {
+          "word": "sao",
+          "startMs": 1340,
+          "endMs": 1675
+        },
+        {
+          "word": "nó",
+          "startMs": 1675,
+          "endMs": 1898
+        },
+        {
+          "word": "không",
+          "startMs": 1898,
+          "endMs": 2456
+        },
+        {
+          "word": "bắt",
+          "startMs": 2456,
+          "endMs": 2791
+        },
+        {
+          "word": "xe",
+          "startMs": 2791,
+          "endMs": 3014
+        },
+        {
+          "word": "về.",
+          "startMs": 3014,
+          "endMs": 3349
+        },
+        {
+          "word": "Nó",
+          "startMs": 3349,
+          "endMs": 3572
+        },
+        {
+          "word": "cười",
+          "startMs": 3572,
+          "endMs": 4018
+        },
+        {
+          "word": "nhẹ:",
+          "startMs": 4018,
+          "endMs": 4464
+        },
+        {
+          "word": "Không,",
+          "startMs": 4464,
+          "endMs": 5134
+        },
+        {
+          "word": "tớ",
+          "startMs": 5134,
+          "endMs": 5357
+        },
+        {
+          "word": "chờ",
+          "startMs": 5357,
+          "endMs": 5692
+        },
+        {
+          "word": "ba",
+          "startMs": 5692,
+          "endMs": 5915
+        },
+        {
+          "word": "tớ.",
+          "startMs": 5915,
+          "endMs": 6250
+        },
+        {
+          "word": "Ba",
+          "startMs": 6250,
+          "endMs": 6473
+        },
+        {
+          "word": "tớ",
+          "startMs": 6473,
+          "endMs": 6696
+        },
+        {
+          "word": "chạy",
+          "startMs": 6696,
+          "endMs": 7142
+        },
+        {
+          "word": "xe",
+          "startMs": 7142,
+          "endMs": 7365
+        },
+        {
+          "word": "ngoài",
+          "startMs": 7365,
+          "endMs": 7923
+        },
+        {
+          "word": "kia",
+          "startMs": 7923,
+          "endMs": 8258
+        },
+        {
+          "word": "cực",
+          "startMs": 8258,
+          "endMs": 8593
+        },
+        {
+          "word": "lắm,",
+          "startMs": 8593,
+          "endMs": 9039
+        },
+        {
+          "word": "tớ",
+          "startMs": 9039,
+          "endMs": 9262
+        },
+        {
+          "word": "mang",
+          "startMs": 9262,
+          "endMs": 9708
+        },
+        {
+          "word": "cơm",
+          "startMs": 9708,
+          "endMs": 10043
+        },
+        {
+          "word": "tối",
+          "startMs": 10043,
+          "endMs": 10378
+        },
+        {
+          "word": "cho",
+          "startMs": 10378,
+          "endMs": 10713
+        },
+        {
+          "word": "ba.",
+          "startMs": 10713,
+          "endMs": 11048
+        }
+      ]
+    },
+    {
+      "id": "scene-10",
+      "title": "Sự thật vỡ òa",
+      "narration": "Lúc đó tôi mới biết, lý do nó hay xuống đầu hẻm... là vì sợ tôi chạy xe quay đầu giữa giờ cao điểm sẽ nguy hiểm.",
+      "imagePath": "scenes/scene-10.vector.png",
+      "audioPath": "audio/scene-10.mp3",
+      "startMs": 48150,
+      "durationMs": 5350,
+      "emotion": "surprised",
+      "cameraMotion": "zoom-in",
+      "setting": "indoor-warm",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Lúc",
+          "startMs": 0,
+          "endMs": 332
+        },
+        {
+          "word": "đó",
+          "startMs": 332,
+          "endMs": 553
+        },
+        {
+          "word": "tôi",
+          "startMs": 553,
+          "endMs": 885
+        },
+        {
+          "word": "mới",
+          "startMs": 885,
+          "endMs": 1217
+        },
+        {
+          "word": "biết,",
+          "startMs": 1217,
+          "endMs": 1770
+        },
+        {
+          "word": "lý",
+          "startMs": 1770,
+          "endMs": 1991
+        },
+        {
+          "word": "do",
+          "startMs": 1991,
+          "endMs": 2212
+        },
+        {
+          "word": "nó",
+          "startMs": 2212,
+          "endMs": 2433
+        },
+        {
+          "word": "hay",
+          "startMs": 2433,
+          "endMs": 2765
+        },
+        {
+          "word": "xuống",
+          "startMs": 2765,
+          "endMs": 3318
+        },
+        {
+          "word": "đầu",
+          "startMs": 3318,
+          "endMs": 3650
+        },
+        {
+          "word": "hẻm...",
+          "startMs": 3650,
+          "endMs": 4314
+        },
+        {
+          "word": "là",
+          "startMs": 4314,
+          "endMs": 4535
+        },
+        {
+          "word": "vì",
+          "startMs": 4535,
+          "endMs": 4756
+        },
+        {
+          "word": "sợ",
+          "startMs": 4756,
+          "endMs": 4977
+        },
+        {
+          "word": "tôi",
+          "startMs": 4977,
+          "endMs": 5309
+        },
+        {
+          "word": "chạy",
+          "startMs": 5309,
+          "endMs": 5752
+        },
+        {
+          "word": "xe",
+          "startMs": 5752,
+          "endMs": 5973
+        },
+        {
+          "word": "quay",
+          "startMs": 5973,
+          "endMs": 6416
+        },
+        {
+          "word": "đầu",
+          "startMs": 6416,
+          "endMs": 6748
+        },
+        {
+          "word": "giữa",
+          "startMs": 6748,
+          "endMs": 7191
+        },
+        {
+          "word": "giờ",
+          "startMs": 7191,
+          "endMs": 7523
+        },
+        {
+          "word": "cao",
+          "startMs": 7523,
+          "endMs": 7855
+        },
+        {
+          "word": "điểm",
+          "startMs": 7855,
+          "endMs": 8298
+        },
+        {
+          "word": "sẽ",
+          "startMs": 8298,
+          "endMs": 8519
+        },
+        {
+          "word": "nguy",
+          "startMs": 8519,
+          "endMs": 8962
+        },
+        {
+          "word": "hiểm.",
+          "startMs": 8962,
+          "endMs": 9515
+        }
+      ]
+    },
+    {
+      "id": "scene-11",
+      "title": "Hộp cơm ấm",
+      "narration": "Tối hôm đó, hai cha con ngồi ăn vội dưới mái hiên. Hộp cơm nguội mất một nửa, nhưng sao lòng tôi lại ấm đến lạ.",
+      "imagePath": "scenes/scene-11.vector.png",
+      "audioPath": "audio/scene-11.mp3",
+      "startMs": 53500,
+      "durationMs": 5350,
+      "emotion": "happy",
+      "cameraMotion": "pan-right",
+      "setting": "indoor-warm",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Tối",
+          "startMs": 0,
+          "endMs": 329
+        },
+        {
+          "word": "hôm",
+          "startMs": 329,
+          "endMs": 658
+        },
+        {
+          "word": "đó,",
+          "startMs": 658,
+          "endMs": 987
+        },
+        {
+          "word": "hai",
+          "startMs": 987,
+          "endMs": 1316
+        },
+        {
+          "word": "cha",
+          "startMs": 1316,
+          "endMs": 1645
+        },
+        {
+          "word": "con",
+          "startMs": 1645,
+          "endMs": 1974
+        },
+        {
+          "word": "ngồi",
+          "startMs": 1974,
+          "endMs": 2413
+        },
+        {
+          "word": "ăn",
+          "startMs": 2413,
+          "endMs": 2632
+        },
+        {
+          "word": "vội",
+          "startMs": 2632,
+          "endMs": 2961
+        },
+        {
+          "word": "dưới",
+          "startMs": 2961,
+          "endMs": 3400
+        },
+        {
+          "word": "mái",
+          "startMs": 3400,
+          "endMs": 3729
+        },
+        {
+          "word": "hiên.",
+          "startMs": 3729,
+          "endMs": 4278
+        },
+        {
+          "word": "Hộp",
+          "startMs": 4278,
+          "endMs": 4607
+        },
+        {
+          "word": "cơm",
+          "startMs": 4607,
+          "endMs": 4936
+        },
+        {
+          "word": "nguội",
+          "startMs": 4936,
+          "endMs": 5485
+        },
+        {
+          "word": "mất",
+          "startMs": 5485,
+          "endMs": 5814
+        },
+        {
+          "word": "một",
+          "startMs": 5814,
+          "endMs": 6143
+        },
+        {
+          "word": "nửa,",
+          "startMs": 6143,
+          "endMs": 6582
+        },
+        {
+          "word": "nhưng",
+          "startMs": 6582,
+          "endMs": 7131
+        },
+        {
+          "word": "sao",
+          "startMs": 7131,
+          "endMs": 7460
+        },
+        {
+          "word": "lòng",
+          "startMs": 7460,
+          "endMs": 7899
+        },
+        {
+          "word": "tôi",
+          "startMs": 7899,
+          "endMs": 8228
+        },
+        {
+          "word": "lại",
+          "startMs": 8228,
+          "endMs": 8557
+        },
+        {
+          "word": "ấm",
+          "startMs": 8557,
+          "endMs": 8776
+        },
+        {
+          "word": "đến",
+          "startMs": 8776,
+          "endMs": 9105
+        },
+        {
+          "word": "lạ.",
+          "startMs": 9105,
+          "endMs": 9434
+        }
+      ]
+    },
+    {
+      "id": "scene-12",
+      "title": "Kết thúc",
+      "narration": "Hóa ra, con cái chưa bao giờ xấu hổ vì đôi tay chai sạn của cha mẹ. Chỉ là chúng ta tự ti quá mà quên mất mình được thương nhiều thế nào.",
+      "imagePath": "scenes/scene-12.vector.png",
+      "audioPath": "audio/scene-12.mp3",
+      "startMs": 58850,
+      "durationMs": 5350,
+      "emotion": "happy",
+      "cameraMotion": "zoom-out",
+      "setting": "city-dusk",
+      "appearance": {
+        "skinColor": "#D49B72",
+        "hairColor": "#2B2623",
+        "hairStyle": "short",
+        "shirtColor": "#3E8E63",
+        "pantsColor": "#2D3648",
+        "hat": "cap",
+        "hatColor": "#2F6F4E",
+        "stubble": true
+      },
+      "words": [
+        {
+          "word": "Hóa",
+          "startMs": 0,
+          "endMs": 333
+        },
+        {
+          "word": "ra,",
+          "startMs": 333,
+          "endMs": 666
+        },
+        {
+          "word": "con",
+          "startMs": 666,
+          "endMs": 999
+        },
+        {
+          "word": "cái",
+          "startMs": 999,
+          "endMs": 1332
+        },
+        {
+          "word": "chưa",
+          "startMs": 1332,
+          "endMs": 1776
+        },
+        {
+          "word": "bao",
+          "startMs": 1776,
+          "endMs": 2109
+        },
+        {
+          "word": "giờ",
+          "startMs": 2109,
+          "endMs": 2442
+        },
+        {
+          "word": "xấu",
+          "startMs": 2442,
+          "endMs": 2775
+        },
+        {
+          "word": "hổ",
+          "startMs": 2775,
+          "endMs": 2997
+        },
+        {
+          "word": "vì",
+          "startMs": 2997,
+          "endMs": 3219
+        },
+        {
+          "word": "đôi",
+          "startMs": 3219,
+          "endMs": 3552
+        },
+        {
+          "word": "tay",
+          "startMs": 3552,
+          "endMs": 3885
+        },
+        {
+          "word": "chai",
+          "startMs": 3885,
+          "endMs": 4329
+        },
+        {
+          "word": "sạn",
+          "startMs": 4329,
+          "endMs": 4662
+        },
+        {
+          "word": "của",
+          "startMs": 4662,
+          "endMs": 4995
+        },
+        {
+          "word": "cha",
+          "startMs": 4995,
+          "endMs": 5328
+        },
+        {
+          "word": "mẹ.",
+          "startMs": 5328,
+          "endMs": 5661
+        },
+        {
+          "word": "Chỉ",
+          "startMs": 5661,
+          "endMs": 5994
+        },
+        {
+          "word": "là",
+          "startMs": 5994,
+          "endMs": 6216
+        },
+        {
+          "word": "chúng",
+          "startMs": 6216,
+          "endMs": 6771
+        },
+        {
+          "word": "ta",
+          "startMs": 6771,
+          "endMs": 6993
+        },
+        {
+          "word": "tự",
+          "startMs": 6993,
+          "endMs": 7215
+        },
+        {
+          "word": "ti",
+          "startMs": 7215,
+          "endMs": 7437
+        },
+        {
+          "word": "quá",
+          "startMs": 7437,
+          "endMs": 7770
+        },
+        {
+          "word": "mà",
+          "startMs": 7770,
+          "endMs": 7992
+        },
+        {
+          "word": "quên",
+          "startMs": 7992,
+          "endMs": 8436
+        },
+        {
+          "word": "mất",
+          "startMs": 8436,
+          "endMs": 8769
+        },
+        {
+          "word": "mình",
+          "startMs": 8769,
+          "endMs": 9213
+        },
+        {
+          "word": "được",
+          "startMs": 9213,
+          "endMs": 9657
+        },
+        {
+          "word": "thương",
+          "startMs": 9657,
+          "endMs": 10322
+        },
+        {
+          "word": "nhiều",
+          "startMs": 10322,
+          "endMs": 10877
+        },
+        {
+          "word": "thế",
+          "startMs": 10877,
+          "endMs": 11210
+        },
+        {
+          "word": "nào.",
+          "startMs": 11210,
+          "endMs": 11654
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "video-pipeline",
+  "version": "1.0.0",
+  "description": "Automated 9:16 Vietnamese animated short video pipeline with Remotion, FFmpeg, and human-in-the-loop approvals",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/remotion/index.ts",
+    "build:check": "tsc --noEmit",
+    "pipeline:script": "tsx src/cli/run-script.ts",
+    "pipeline:visuals": "tsx src/cli/run-visuals.ts",
+    "pipeline:audio": "tsx src/cli/run-audio.ts",
+    "pipeline:render": "tsx src/cli/run-render.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/media-utils": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.2.0",
+    "msedge-tts": "^2.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

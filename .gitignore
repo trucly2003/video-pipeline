@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+.tools/
+lemo-opuscar/
+__pycache__/
+.env
+dist/
+out/
+projects/*/output.mp4
+projects/*/audio/*.mp3
+projects/*/audio/*.wav
+public/*.mp3
+*.mp4
+*.wav
+*.log

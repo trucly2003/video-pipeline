@@ -1,0 +1,65 @@
+{
+  "characters": [
+    {
+      "id": "char-hung",
+      "name": "Chú Hùng",
+      "imagePath": "characters/char-hung.png"
+    },
+    {
+      "id": "char-linh",
+      "name": "Bé Linh",
+      "imagePath": "characters/char-linh.png"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "scene-01",
+      "imagePath": "scenes/scene-01.vector.png"
+    },
+    {
+      "sceneId": "scene-02",
+      "imagePath": "scenes/scene-02.vector.png"
+    },
+    {
+      "sceneId": "scene-03",
+      "imagePath": "scenes/scene-03.vector.png"
+    },
+    {
+      "sceneId": "scene-04",
+      "imagePath": "scenes/scene-04.vector.png"
+    },
+    {
+      "sceneId": "scene-05",
+      "imagePath": "scenes/scene-05.vector.png"
+    },
+    {
+      "sceneId": "scene-06",
+      "imagePath": "scenes/scene-06.vector.png"
+    },
+    {
+      "sceneId": "scene-07",
+      "imagePath": "scenes/scene-07.vector.png"
+    },
+    {
+      "sceneId": "scene-08",
+      "imagePath": "scenes/scene-08.vector.png"
+    },
+    {
+      "sceneId": "scene-09",
+      "imagePath": "scenes/scene-09.vector.png"
+    },
+    {
+      "sceneId": "scene-10",
+      "imagePath": "scenes/scene-10.vector.png"
+    },
+    {
+      "sceneId": "scene-11",
+      "imagePath": "scenes/scene-11.vector.png"
+    },
+    {
+      "sceneId": "scene-12",
+      "imagePath": "scenes/scene-12.vector.png"
+    }
+  ],
+  "approved": true
+}
